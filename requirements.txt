@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary  # or mysql-connector-python
+langgraph
+langchain-groq
+langchain
+pydantic
+python-dotenv
